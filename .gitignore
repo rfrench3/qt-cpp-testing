@@ -1,0 +1,33 @@
+# Build directories
+build/
+bin/
+
+# IDE files
+.vscode/
+.idea/
+*.pro.user*
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Qt MOC files
+moc_*.cpp
+moc_*.h
+*.moc
+
+# Qt resource files
+qrc_*.cpp
+
+# Temporary files
+*~
+*.tmp
+*.temp
+
+# OS specific
+.DS_Store
+Thumbs.db
